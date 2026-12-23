@@ -72,7 +72,7 @@ export default function V3Page() {
           {config.subheadline}
         </p>
 
-        <ZeroDistractionForm
+        <ZeroDistractionForm companyName={config.companyName}
           accentColor={config.accentColor}
           serviceAreas={parsedServiceAreas}
           disqualifiedPropertyTypes={disqualifiedPropertyTypes}
